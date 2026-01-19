@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Author: Mary Jain Joshy - 9019215 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail | E-commerce Lite</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header-gradient">
+        <div class="logo-container">
+            <h1>E-commerce Lite Dashboard</h1>
+            <p class="tagline">Your Ultimate Cosmetics Shopping Experience</p>
+        </div>
+        <div class="user-section">
+            <span id="userName" style="display: none;"></span>
+            <a href="#" id="logoutLink" class="nav-link" style="display: none;">Logout</a>
+        </div>
+        <nav class="nav-modern">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="products.html" class="nav-link active">Products</a>
+            <a href="cart.html" class="nav-link">Cart</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+
+        </nav>
+    </header>
+
+    <main>
+        <div class="product-filters animate-on-load" id="productDetail">
+            <!-- Product details will be populated here -->
+            <a href="cart.html" class="cta-button" id="goToCartBtn">Go to Cart</a>
+        </div>
+        
+        <section class="testimonials">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonial-slider">
+                <div class="testimonial-item">
+                    <p>"The quality of products is amazing. I've been a loyal customer for years now!"</p>
+                    <p class="author">- Sarah Johnson</p>
+                </div>
+                <div class="testimonial-item">
+                    <p>"Fast shipping and excellent customer service. Highly recommended!"</p>
+                    <p class="author">- Michael Brown</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-choose-us">
+            <h2 class="text-center">Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <img src="images/quality.png" alt="Quality Products">
+                    <h4>Quality Products</h4>
+                    <p>We offer only the highest quality products that pass our rigorous standards.</p>
+                </div>
+                <div class="feature-item">
+                    <img src="images/shipping.png" alt="Fast Shipping">
+                    <h4>Fast Shipping</h4>
+                    <p>Get your orders delivered quickly with our expedited shipping options.</p>
+                </div>
+                <div class="feature-item">
+                    <img src="images/support.png" alt="24/7 Support">
+                    <h4>24/7 Support</h4>
+                    <p>Our customer service team is available around the clock to assist you.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <h3>Subscribe to Our Newsletter</h3>
+            <p>Stay updated with our latest products and exclusive offers.</p>
+            <form id="newsletterForm">
+                <input type="email" placeholder="Enter your email address">
+                <button type="submit" class="cta-button">Subscribe</button>
+            </form>
+        </section>
+    </main>
+
+      
+    <footer class="footer-modern">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Returns & Refunds</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: <a href="mailto:support@ecommercelite.com">support@ecommercelite.com</a></p>
+                <p>Phone: +1 (555) 123-4567</p>
+
+            </div>
+        </div>
+        
+        <p class="mt-3">© 2025 E-commerce Dashboard By Mary Jain Joshy - 9019215 - All rights reserved.</p>
+    </footer>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script type="module" src="js/productDetail.js"></script>
+</body>
+</html>

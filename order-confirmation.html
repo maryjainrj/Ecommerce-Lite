@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Author: Mary Jain Joshy - 9019215 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation | E-commerce Lite</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header-gradient">
+        <div class="logo-container">
+            <h1>E-commerce Lite Dashboard</h1>
+            <p class="tagline">Your Ultimate Cosmetics Shopping Experience</p>
+        </div>
+        <div class="user-section">
+            <span id="userName" style="display: none;"></span>
+            <a href="#" id="logoutLink" class="nav-link" style="display: none;">Logout</a>
+        </div>
+        <nav class="nav-modern">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="products.html" class="nav-link">Products</a>
+            <a href="cart.html" class="nav-link">Cart</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+
+        </nav>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </header>
+
+    <main>
+        <section class="product-filters animate-on-load">
+            <h2>Order Confirmation</h2>
+            <p id="userGreeting">Thank you for your order!</p>
+            <div id="orderDetails" class="products-grid mt-3">
+                <!-- Order details will be populated here -->
+            </div>
+            <div class="mt-3" id="orderSummary">
+                <div class="product-card">
+                    <h3 class="product-title">Order Summary</h3>
+                    <div class="product-description" id="orderTotal">
+                        <!-- Order total will be populated here -->
+                    </div>
+                </div>
+            </div>
+            <div class="controls mt-3">
+                <a href="products.html" class="cta-button">Continue Shopping</a>
+            </div>
+        </section>
+    </main>
+
+        
+    <footer class="footer-modern">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Returns & Refunds</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: <a href="mailto:support@ecommercelite.com">support@ecommercelite.com</a></p>
+                <p>Phone: +1 (555) 123-4567</p>
+
+            </div>
+        </div>
+        
+        <p class="mt-3">© 2025 E-commerce Dashboard By Mary Jain Joshy - 9019215 - All rights reserved.</p>
+    </footer>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script type="module" src="js/orderConfirmation.js"></script>
+</body>
+</html>

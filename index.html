@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Author: Mary Jain Joshy -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Lite Dashboard | Cosmetics Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+    <header class="header-gradient">
+        <div class="logo-container">
+            <h1>E-commerce Lite Dashboard</h1>
+            <p class="tagline">Your Ultimate Cosmetics Shopping Experience</p>
+        </div>
+        <div class="user-section">
+            <span id="userName" style="display: none;"></span>
+            <a href="#" id="logoutLink" class="nav-link" style="display: none;">Logout</a>
+        </div>
+        <nav class="nav-modern">
+            <a href="index.html" class="nav-link active">Home</a>
+            <a href="products.html" class="nav-link">Products</a>
+            <a href="cart.html" class="nav-link">Cart</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+
+        </nav>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero animate-on-load">
+            <div class="hero-content">
+                <h2>Discover Premium Cosmetics</h2>
+                <p>Shop the latest trends in beauty with real-time data from the <a href="https://dummyjson.com/" target="_blank">DummyJSON API</a>.</p>
+                <a href="products.html"><button class="cta-button">Explore Now</button></a>
+            </div>
+            <img src="images/hero.jpg" alt="Cosmetics Hero" class="hero-image">
+        </section>
+
+        <!-- Promotions Banner -->
+        <section class="promotions-banner">
+            <h3>Special Offer!</h3>
+            <p>Get 20% off your first order with code <strong>FIRST20</strong>. Limited time only!</p>
+            <a href="products.html"><button class="cta-button">Shop Now</button></a>
+        </section>
+
+        <!-- Dashboard Intro -->
+        <section class="dashboard-intro">
+            <h3>Your Cosmetics Dashboard</h3>
+            <p>Explore a curated selection of skincare, makeup, and fragrances. Filter by category and enjoy a seamless shopping experience powered by real-time data.</p>
+            <div class="stats">
+                <div class="stat-item">
+                    <h4>100+</h4>
+                    <p>Products Available</p>
+                </div>
+                <div class="stat-item">
+                    <h4>10+</h4>
+                    <p>Categories</p>
+                </div>
+                <div class="stat-item">
+                    <h4>Real-Time</h4>
+                    <p>Data Updates</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="why-choose-us">
+            <h3>Why Choose E-commerce Lite?</h3>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <img src="images/quality.png" alt="Quality">
+                    <h4>Top Quality</h4>
+                    <p>Handpicked cosmetics from leading brands.</p>
+                </div>
+                <div class="feature-item">
+                    <img src="images/shipped.png" alt="Shipping">
+                    <h4>Fast Shipping</h4>
+                    <p>Free delivery on orders over $50.</p>
+                </div>
+                <div class="feature-item">
+                    <img src="images/support.png" alt="Support">
+                    <h4>24/7 Support</h4>
+                    <p>Contact us anytime for assistance.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Filters -->
+        <section class="product-filters">
+            <h3>Find Your Perfect Product</h3>
+            <div class="filter-options">
+                <select id="categoryFilter">
+                    <option value="">All Categories</option>
+                    <option value="skincare">Skincare</option>
+                    <option value="makeup">Makeup</option>
+                    <option value="fragrances">Fragrances</option>
+                </select>
+                <input type="text" id="searchBar" placeholder="Search products...">
+                <button class="filter-button">Apply Filters</button>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="featured-products">
+            <h3>Featured Collections</h3>
+            <div class="product-grid" id="productGrid">
+                <!-- Dynamically populated via JS with DummyJSON API -->
+            </div>
+            <a href="products.html" class="see-more">See All Products</a>
+        </section>
+
+        <!-- Our Brands -->
+        <section class="our-brands">
+            <h3>Our Trusted Brands</h3>
+            <div class="brands-grid">
+                <img src="images/loreal.png" alt="L'Oréal Paris">
+                <img src="images/make-up.png" alt="Maybelline">
+                <img src="images/cosmetics.png" alt="Nivea">
+                <img src="images/beauty.png" alt="MAC Cosmetics">
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <h3>What Our Customers Say</h3>
+            <div class="testimonial-slider">
+                <div class="testimonial-item">
+                    <p>"Amazing selection and super fast delivery. My go-to for beauty products!"</p>
+                    <p class="author">- Sarah M., Skincare Enthusiast</p>
+                </div>
+                <div class="testimonial-item">
+                    <p>"The real-time updates make shopping so easy. Love the variety!"</p>
+                    <p class="author">- Emily R., Makeup Lover</p>
+                </div>
+                <div class="testimonial-item">
+                    <p>"Fantastic customer service and quality products. Highly recommend!"</p>
+                    <p class="author">- Lisa K., Fragrance Fan</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Blog Posts -->
+        <section class="blog-posts">
+            <h3>Beauty Tips & Trends</h3>
+            <div class="blog-grid">
+                <article class="blog-item">
+                    <img src="images/skincare.jpg" alt="Skincare Tips">
+                    <h4>5 Skincare Tips for Glowing Skin</h4>
+                    <p>Unlock the secrets to radiant skin with these expert tips.</p>
+                    <a href="blog/skincare-tips.html" class="read-more">Read More</a>
+                </article>
+                <article class="blog-item">
+                    <img src="images/trends.jpg" alt="Makeup Trends">
+                    <h4>Top Makeup Trends for 2025</h4>
+                    <p>Get ahead of the curve with these stunning looks.</p>
+                    <a href="blog/makeup-trends.html" class="read-more">Read More</a>
+                </article>
+                <article class="blog-item">
+                    <img src="images/perfume.jpg" alt="Fragrance Guide">
+                    <h4>Choosing the Right Fragrance</h4>
+                    <p>Find your perfect scent with our simple guide.</p>
+                    <a href="blog/fragrance-guide.html" class="read-more">Read More</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Newsletter Signup -->
+        <section class="newsletter">
+            <h3>Stay Updated</h3>
+            <p>Join our community for exclusive offers, beauty tips, and the latest product launches!</p>
+            <form id="newsletterForm">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="cta-button">Subscribe</button>
+            </form>
+        </section>
+    </main>
+
+        
+    <footer class="footer-modern">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Returns & Refunds</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: <a href="mailto:support@ecommercelite.com">support@ecommercelite.com</a></p>
+                <p>Phone: +1 (555) 123-4567</p>
+
+            </div>
+        </div>
+        
+        <p class="mt-3">© 2025 E-commerce Dashboard By Mary Jain Joshy - 9019215 - All rights reserved.</p>
+    </footer>
+    
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
